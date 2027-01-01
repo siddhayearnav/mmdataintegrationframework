@@ -1,0 +1,4 @@
+table,row,run_ids
+Sleep: new people and shifted signals,ours,sleep_edf-ours-s0-62f334e1 sleep_edf-ours-s1-8f60438f sleep_edf-ours-s2-77f7949f sleep_edf-ours-s3-0bd2adc9 sleep_edf-ours-s4-4d8e0e90
+Sleep: new people and shifted signals,concat,sleep_edf-concat-s0-2044dbfd sleep_edf-concat-s1-1c3956e6 sleep_edf-concat-s2-aeee3bb1 sleep_edf-concat-s3-44ca3fb3 sleep_edf-concat-s4-6e1b906d
+Sleep: new people and shifted signals,ours_no_attention,sleep_edf-ours_no_attention-s0-88c82260 sleep_edf-ours_no_attention-s1-ee0b55ff sleep_edf-ours_no_attention-s2-9664c456 sleep_edf-ours_no_attention-s3-cdaaae76 sleep_edf-ours_no_attention-s4-bd8178c5
