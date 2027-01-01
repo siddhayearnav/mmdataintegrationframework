@@ -1,0 +1,33 @@
+mosi label.csv rows 2199 Counter({'train': 1284, 'test': 686, 'valid': 229})
+
+## train {'raw_text': ((1284,), '<U581'), 'audio': ((1284, 50, 5), 'float64'), 'vision': ((1284, 50, 20), 'float64'), 'id': ('list', 1284), 'text': ((1284, 50, 768), 'float32'), 'text_bert': ((1284, 3, 50), 'int64'), 'annotations': ('list', 1284), 'classification_labels': ((1284,), 'float64'), 'regression_labels': ((1284,), 'float64')}
+n 1284 uniq 1284 videos 52 label -3.0 3.0 mean 0.2345 sd 1.5095 nan 0 neg/0/pos 552 53 679
+label mismatch vs csv 0 text mismatch 0 split mismatch 0
+text (1284, 50, 768) inf 0 nan 0 range -10.1..4.42 zero frames 0.0% clips all-zero 0
+audio (1284, 50, 5) inf 0 nan 0 range -3.11..3.13 zero frames 75.9% clips all-zero 0
+vision (1284, 50, 20) inf 0 nan 0 range -1..1 zero frames 76.1% clips all-zero 1
+tokens median 12.0 at cap50 9
+
+## valid {'raw_text': ((229,), '<U231'), 'audio': ((229, 50, 5), 'float64'), 'vision': ((229, 50, 20), 'float64'), 'id': ('list', 229), 'text': ((229, 50, 768), 'float32'), 'text_bert': ((229, 3, 50), 'int64'), 'annotations': ('list', 229), 'classification_labels': ((229,), 'float64'), 'regression_labels': ((229,), 'float64')}
+n 229 uniq 229 videos 10 label -3.0 3.0 mean 0.3095 sd 1.6492 nan 0 neg/0/pos 92 13 124
+label mismatch vs csv 0 text mismatch 0 split mismatch 0
+text (229, 50, 768) inf 0 nan 0 range -9.71..4.3 zero frames 0.0% clips all-zero 0
+audio (229, 50, 5) inf 0 nan 0 range -3.12..3.11 zero frames 77.0% clips all-zero 0
+vision (229, 50, 20) inf 0 nan 0 range -1.11..1.67 zero frames 77.1% clips all-zero 0
+tokens median 12.0 at cap50 0
+
+## test {'raw_text': ((686,), '<U575'), 'audio': ((686, 50, 5), 'float64'), 'vision': ((686, 50, 20), 'float64'), 'id': ('list', 686), 'text': ((686, 50, 768), 'float32'), 'text_bert': ((686, 3, 50), 'int64'), 'annotations': ('list', 686), 'classification_labels': ((686,), 'float64'), 'regression_labels': ((686,), 'float64')}
+n 686 uniq 686 videos 31 label -3.0 3.0 mean -0.3170 sd 1.5884 nan 0 neg/0/pos 379 30 277
+label mismatch vs csv 0 text mismatch 0 split mismatch 0
+text (686, 50, 768) inf 0 nan 0 range -9.95..4.4 zero frames 0.0% clips all-zero 0
+audio (686, 50, 5) inf 0 nan 0 range -3.13..3.11 zero frames 72.6% clips all-zero 0
+vision (686, 50, 20) inf 0 nan 0 range -1.2..1.21 zero frames 72.8% clips all-zero 1
+tokens median 14.0 at cap50 14
+train valid shared clips 0 shared videos 0 shared identical text>5 words 0
+train test shared clips 0 shared videos 0 shared identical text>5 words 0
+valid test shared clips 0 shared videos 0 shared identical text>5 words 0
+mean-baseline valid MAE 1.4188 (train mean) 1.4205 (train median) acc non0 predicting pos 0.5741
+official train 52 ours in it 52 ours not in it 0
+official valid 10 ours in it 10 ours not in it 0
+official test 31 ours in it 31 ours not in it 0
+(10 random clips were also printed here to compare label and words by eye; left out because the dataset has no licence to pass on)

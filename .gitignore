@@ -1,0 +1,22 @@
+# datasets and working folders (too large, or not ours to pass on)
+data/
+runs/
+runs_*/
+report/
+report_smoke/
+damaged-data-test/cache/
+damaged-data-test/raw/
+damaged-data-test/preds/
+damaged-data-test/film/
+damaged-data-test/people.json
+timing-test/work/
+*.pt
+*.npz
+*.npy
+*.pkl
+ten_examples.csv
+
+# made by tools
+__pycache__/
+*.pyc
+.pytest_cache/
