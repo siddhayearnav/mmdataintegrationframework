@@ -1,0 +1,39 @@
+# Every setting for the film experiments. Fixed before any model was trained.
+dataset: mm_imdb
+source:
+  url: https://archive.org/download/mmimdb/mmimdb.tar.gz
+  split: split.json from the dataset's authors
+
+data:
+  text_encoder: bert-base-uncased, frozen, last layer
+  image_encoder: vit_small_patch32_224.augreg_in21k, frozen, last layer
+  text_steps: 50             # 200 BERT tokens, averaged in fours
+  image_steps: 49            # a 7 x 7 grid of poster patches
+  genres: 23                 # the 23 genres of the original paper
+
+model:                       # as in the MOSI and sleep studies
+  target_params: 260000
+  heads: 4
+  modality_dropout: 0.3
+
+train:
+  batch_size: 128
+  max_epochs: 60
+  patience: 8                # stop after this many epochs without a better validation macro-F1
+  grad_clip: 1.0
+  lr: 0.001
+  dropout: 0.1
+  weight_decay: 0.01
+
+threshold: 0.5               # a genre is chosen when its chance is above this; never tuned
+
+tuning:                      # 2 x 2 x 2 = 8 settings, tried once each for every must-have model
+  seed: 100
+  lr: [0.0003, 0.001]
+  dropout: [0.1, 0.3]
+  weight_decay: [0.0001, 0.01]
+
+seeds: [0, 1, 2, 3, 4]
+missing_rates: [0.0, 0.25, 0.5, 0.75, 1.0]
+mask_seed: 777
+bootstrap_samples: 10000
