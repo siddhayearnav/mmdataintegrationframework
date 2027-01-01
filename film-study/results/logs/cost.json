@@ -1,0 +1,90 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.16.0+cu132",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.10.0",
+    "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+    "device": "cpu (4 cores, 1 threads per run)",
+    "code_sha256": "cc81ed9c8cdc8e15b86f7c9b2f44b7dbd6d8be08682e8632b9c4973b7680d782"
+  },
+  "models": {
+    "text": {
+      "run_id": "mm_imdb-text-s0-c1f35ddd",
+      "parameters": 257047,
+      "inference_ms_one_film": 0.9349259999567039,
+      "inference_ms_per_film_in_batch": 0.4178416484377223,
+      "train_seconds_per_run": 452.3271720607998,
+      "seconds_per_epoch": 23.809998942010786,
+      "train_run_ids": [
+        "mm_imdb-text-s0-c1f35ddd",
+        "mm_imdb-text-s1-73aba535",
+        "mm_imdb-text-s2-e50875c3",
+        "mm_imdb-text-s3-09000bee",
+        "mm_imdb-text-s4-447bd9eb"
+      ]
+    },
+    "image": {
+      "run_id": "mm_imdb-image-s0-300586ed",
+      "parameters": 254615,
+      "inference_ms_one_film": 0.9222629999499077,
+      "inference_ms_per_film_in_batch": 0.34054301562402856,
+      "train_seconds_per_run": 1010.7035758968013,
+      "seconds_per_epoch": 25.81196103083719,
+      "train_run_ids": [
+        "mm_imdb-image-s0-300586ed",
+        "mm_imdb-image-s1-206f761d",
+        "mm_imdb-image-s2-f6fa234d",
+        "mm_imdb-image-s3-35723f81",
+        "mm_imdb-image-s4-6c1c4247"
+      ]
+    },
+    "concat": {
+      "run_id": "mm_imdb-concat-s0-78aa0371",
+      "parameters": 254343,
+      "inference_ms_one_film": 1.3241295000057107,
+      "inference_ms_per_film_in_batch": 0.44785347656262076,
+      "train_seconds_per_run": 691.9204130653982,
+      "seconds_per_epoch": 32.616916064231994,
+      "train_run_ids": [
+        "mm_imdb-concat-s0-78aa0371",
+        "mm_imdb-concat-s1-6ee8dbb5",
+        "mm_imdb-concat-s2-b84724f0",
+        "mm_imdb-concat-s3-3f7015f8",
+        "mm_imdb-concat-s4-ad574e19"
+      ]
+    },
+    "ours": {
+      "run_id": "mm_imdb-ours-s0-98fe67e0",
+      "parameters": 265465,
+      "inference_ms_one_film": 1.8241319999674488,
+      "inference_ms_per_film_in_batch": 0.5467090000008668,
+      "train_seconds_per_run": 945.2529853641997,
+      "seconds_per_epoch": 44.43687145261942,
+      "train_run_ids": [
+        "mm_imdb-ours-s0-98fe67e0",
+        "mm_imdb-ours-s1-6f165bb2",
+        "mm_imdb-ours-s2-da5e49fb",
+        "mm_imdb-ours-s3-a5469a01",
+        "mm_imdb-ours-s4-26a90c34"
+      ]
+    },
+    "ours_no_attention": {
+      "run_id": "mm_imdb-ours_no_attention-s0-1cab5029",
+      "parameters": 264065,
+      "inference_ms_one_film": 1.3992419999908634,
+      "inference_ms_per_film_in_batch": 0.467105867186568,
+      "train_seconds_per_run": 793.1535083982004,
+      "seconds_per_epoch": 28.65934691061816,
+      "train_run_ids": [
+        "mm_imdb-ours_no_attention-s0-1cab5029",
+        "mm_imdb-ours_no_attention-s1-982a372f",
+        "mm_imdb-ours_no_attention-s2-6b42f552",
+        "mm_imdb-ours_no_attention-s3-b84da81e",
+        "mm_imdb-ours_no_attention-s4-2facb304"
+      ]
+    }
+  },
+  "peak_process_memory_mb_with_data": 649.50390625
+}

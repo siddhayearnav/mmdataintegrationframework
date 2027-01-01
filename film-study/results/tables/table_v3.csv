@@ -1,0 +1,4 @@
+Model,Correct,Poster image shuffled,Plot text shuffled
+Concat fusion,0.575 ± 0.005,0.475 ± 0.008,0.133 ± 0.005
+Prediction averaging,0.400 ± 0.022,0.202 ± 0.031,0.107 ± 0.006
+Ours (attention + gate),0.579 ± 0.003,0.498 ± 0.004,0.136 ± 0.007

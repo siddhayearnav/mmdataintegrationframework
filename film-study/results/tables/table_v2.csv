@@ -1,0 +1,11 @@
+Removed,Model,0%,25%,50%,75%,100%
+Plot text removed,Text only,0.557 ± 0.005,0.468 ± 0.004,0.372 ± 0.005,0.218 ± 0.006,0.030 ± 0.000
+Plot text removed,Image only,0.274 ± 0.007,0.274 ± 0.007,0.274 ± 0.007,0.274 ± 0.007,0.274 ± 0.007
+Plot text removed,Concat fusion,0.575 ± 0.005,0.499 ± 0.007,0.422 ± 0.007,0.306 ± 0.011,0.179 ± 0.014
+Plot text removed,Ours (attention + gate),0.579 ± 0.003,0.507 ± 0.007,0.437 ± 0.005,0.330 ± 0.008,0.209 ± 0.007
+Plot text removed,Prediction averaging,0.400 ± 0.022,0.365 ± 0.015,0.337 ± 0.013,0.303 ± 0.009,0.274 ± 0.007
+Poster image removed,Text only,0.557 ± 0.005,0.557 ± 0.005,0.557 ± 0.005,0.557 ± 0.005,0.557 ± 0.005
+Poster image removed,Image only,0.274 ± 0.007,0.233 ± 0.004,0.182 ± 0.004,0.115 ± 0.002,0.030 ± 0.000
+Poster image removed,Concat fusion,0.575 ± 0.005,0.564 ± 0.008,0.548 ± 0.008,0.536 ± 0.010,0.518 ± 0.013
+Poster image removed,Ours (attention + gate),0.579 ± 0.003,0.574 ± 0.006,0.565 ± 0.004,0.560 ± 0.006,0.550 ± 0.007
+Poster image removed,Prediction averaging,0.400 ± 0.022,0.449 ± 0.013,0.484 ± 0.009,0.529 ± 0.003,0.557 ± 0.005

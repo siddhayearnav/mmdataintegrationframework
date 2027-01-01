@@ -1,0 +1,27 @@
+{
+  "text": {
+    "lr": 0.001,
+    "dropout": 0.1,
+    "weight_decay": 0.0001
+  },
+  "image": {
+    "lr": 0.001,
+    "dropout": 0.3,
+    "weight_decay": 0.0001
+  },
+  "concat": {
+    "lr": 0.001,
+    "dropout": 0.1,
+    "weight_decay": 0.0001
+  },
+  "ours": {
+    "lr": 0.001,
+    "dropout": 0.1,
+    "weight_decay": 0.0001
+  },
+  "ours_no_attention": {
+    "lr": 0.001,
+    "dropout": 0.1,
+    "weight_decay": 0.0001
+  }
+}

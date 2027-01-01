@@ -1,0 +1,8 @@
+Model,Train macro-F1,Validation macro-F1,Test macro-F1,Loss curves
+Text only,0.701 ± 0.042,0.557 ± 0.005,0.539 ± 0.002,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+Image only,0.595 ± 0.083,0.274 ± 0.007,0.258 ± 0.004,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+Concat fusion,0.730 ± 0.055,0.575 ± 0.005,0.561 ± 0.002,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+Ours (attention + gate),0.731 ± 0.047,0.579 ± 0.003,0.565 ± 0.004,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+Ours without attention,0.787 ± 0.021,0.579 ± 0.005,0.561 ± 0.004,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+Ours without gate,0.752 ± 0.026,0.582 ± 0.003,0.571 ± 0.006,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+Ours without modality dropout,0.803 ± 0.042,0.576 ± 0.005,0.561 ± 0.004,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)

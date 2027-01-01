@@ -1,0 +1,7 @@
+Ours against,Measure,Difference,95% interval,p,p after Holm,Verdict
+Text only,Macro-F1,+0.0258,+0.0205 to +0.0311,0.0002,0.0012,ours is better
+Text only,Weighted F1,+0.0209,+0.0176 to +0.0241,0.0002,0.0012,ours is better
+Concat fusion,Macro-F1,+0.0036,-0.0003 to +0.0076,0.0742,0.1884,no clear difference
+Concat fusion,Weighted F1,+0.0006,-0.0016 to +0.0030,0.5827,0.5827,no clear difference
+Ours without attention,Macro-F1,+0.0041,-0.0002 to +0.0085,0.0628,0.1884,no clear difference
+Ours without attention,Weighted F1,+0.0037,+0.0011 to +0.0062,0.0038,0.0152,ours is better

@@ -1,0 +1,6 @@
+Model,Parameters,Training s per run,s per epoch,"Inference ms, one film","ms per film, batch of 64"
+Text only,"257,047",452,23.8,0.93,0.418
+Image only,"254,615",1011,25.8,0.92,0.341
+Concat fusion,"254,343",692,32.6,1.32,0.448
+Ours (attention + gate),"265,465",945,44.4,1.82,0.547
+Ours without attention,"264,065",793,28.7,1.40,0.467

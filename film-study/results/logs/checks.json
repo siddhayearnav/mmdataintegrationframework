@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checks": {
+    "No shared films, plots or posters": {
+      "passed": true,
+      "detail": "no shared film, plot or poster"
+    },
+    "Labels and split match the original records": {
+      "passed": true,
+      "detail": "0 films disagree with the original records; 0 films outside their official split"
+    },
+    "Metrics match a trusted library": {
+      "passed": true,
+      "detail": "largest difference from scikit-learn: 2.0e-09"
+    },
+    "Baseline to beat": {
+      "passed": true,
+      "detail": "choosing every genre gives validation macro-F1 0.179; always giving the usual genre shares gives 0.030 and loss 0.288"
+    },
+    "Can memorise 20 films": {
+      "passed": true,
+      "detail": "micro-F1 on those 20 films: 1.000 (must be 1)"
+    },
+    "Masked modes have no effect": {
+      "passed": true,
+      "detail": "largest change in any prediction: 0"
+    },
+    "Scrambled labels teach nothing": {
+      "passed": true,
+      "detail": "best validation loss 1.000 times the baseline's; mean AUC 0.513 (0.5 = chance)"
+    }
+  }
+}
