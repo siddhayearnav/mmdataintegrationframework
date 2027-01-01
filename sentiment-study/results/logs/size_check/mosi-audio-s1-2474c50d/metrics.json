@@ -1,0 +1,33 @@
+{
+  "run_id": "mosi-audio-s1-2474c50d",
+  "best_epoch": 3,
+  "epochs": 11,
+  "valid": {
+    "mae": 1.3323450424183794,
+    "corr": 0.2794080664682658,
+    "acc2": 0.6481481481481481,
+    "f1": 0.6312169312169311,
+    "acc2_with_neutral": 0.6593886462882096,
+    "f1_with_neutral": 0.6430186970005403,
+    "clips": 229,
+    "clips_without_neutral": 216
+  },
+  "train": {
+    "mae": 1.269816001011871,
+    "corr": 0.23111255782060555,
+    "acc2": 0.5881397238017871,
+    "f1": 0.5745372884277432,
+    "acc2_with_neutral": 0.5950155763239875,
+    "f1_with_neutral": 0.5819961570316043,
+    "clips": 1284,
+    "clips_without_neutral": 1231
+  },
+  "baseline_valid_mae": 1.4187945127487183,
+  "train_label_mean": 0.2344885617494583,
+  "parameters": 63281,
+  "width": 80,
+  "train_seconds": 16.85557620000145,
+  "diagnosis": [
+    "no clear overfitting or underfitting"
+  ]
+}

@@ -1,0 +1,7 @@
+Model,Parameters,Training s per run,s per epoch,"Inference ms, one clip","ms per clip, batch of 64",Peak training memory MB
+Text only,"254,209",21.8,1.43,1.18,0.161,TBD (needs a GPU)
+Audio only,"265,945",17.6,1.57,0.96,0.109,TBD (needs a GPU)
+Video only,"256,169",15.6,1.59,0.87,0.135,TBD (needs a GPU)
+Concat fusion,"252,001",46.9,2.35,1.87,0.321,TBD (needs a GPU)
+Ours (attention + gate),"265,988",59.5,2.97,3.73,0.448,TBD (needs a GPU)
+Ours without attention,"259,564",46.6,2.48,2.39,0.268,TBD (needs a GPU)

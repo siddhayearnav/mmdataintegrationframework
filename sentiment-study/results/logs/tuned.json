@@ -1,0 +1,32 @@
+{
+  "text": {
+    "lr": 0.001,
+    "dropout": 0.3,
+    "weight_decay": 0.0001
+  },
+  "audio": {
+    "lr": 0.0003,
+    "dropout": 0.3,
+    "weight_decay": 0.0001
+  },
+  "video": {
+    "lr": 0.001,
+    "dropout": 0.3,
+    "weight_decay": 0.01
+  },
+  "concat": {
+    "lr": 0.001,
+    "dropout": 0.3,
+    "weight_decay": 0.01
+  },
+  "ours": {
+    "lr": 0.001,
+    "dropout": 0.1,
+    "weight_decay": 0.01
+  },
+  "ours_no_attention": {
+    "lr": 0.001,
+    "dropout": 0.3,
+    "weight_decay": 0.0001
+  }
+}

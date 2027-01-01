@@ -1,0 +1,7 @@
+Ours against,Measure,Difference,95% interval,p,p after Holm,Verdict
+Text only,MAE,+0.0148,-0.0199 to +0.0542,0.4298,1.0000,no clear difference
+Text only,Accuracy,+0.0006,-0.0197 to +0.0212,0.9599,1.0000,no clear difference
+Concat fusion,MAE,+0.0101,-0.0181 to +0.0390,0.5051,1.0000,no clear difference
+Concat fusion,Accuracy,-0.0058,-0.0218 to +0.0094,0.4540,1.0000,no clear difference
+Ours without attention,MAE,+0.0023,-0.0207 to +0.0291,0.8705,1.0000,no clear difference
+Ours without attention,Accuracy,-0.0052,-0.0198 to +0.0092,0.4790,1.0000,no clear difference

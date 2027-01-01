@@ -1,0 +1,12 @@
+Model,Train MAE,Validation MAE,Test MAE,Loss curves
+Text only,0.454 ± 0.066,0.886 ± 0.014,0.951 ± 0.013,overfitting after the best epoch: validation got worse while training improved
+Audio only,1.253 ± 0.012,1.330 ± 0.006,1.434 ± 0.027,no clear overfitting or underfitting; overfitting after the best epoch: validation got worse while training improved
+Video only,1.154 ± 0.024,1.377 ± 0.025,1.436 ± 0.028,overfitting after the best epoch: validation got worse while training improved
+Concat fusion,0.439 ± 0.106,0.886 ± 0.026,0.956 ± 0.024,overfitting after the best epoch: validation got worse while training improved
+Ours (attention + gate),0.386 ± 0.109,0.871 ± 0.009,0.966 ± 0.011,overfitting after the best epoch: validation got worse while training improved
+"Ours, text + audio",0.467 ± 0.069,0.871 ± 0.024,0.960 ± 0.030,overfitting after the best epoch: validation got worse while training improved
+"Ours, text + video",0.403 ± 0.097,0.882 ± 0.020,0.957 ± 0.024,overfitting after the best epoch: validation got worse while training improved
+"Ours, audio + video",1.007 ± 0.088,1.309 ± 0.042,1.439 ± 0.063,no clear overfitting or underfitting; overfitting after the best epoch: validation got worse while training improved
+Ours without attention,0.419 ± 0.053,0.884 ± 0.012,0.964 ± 0.027,no clear overfitting or underfitting; overfitting after the best epoch: validation got worse while training improved
+Ours without gate,0.470 ± 0.100,0.887 ± 0.014,0.988 ± 0.034,no clear overfitting or underfitting; overfitting after the best epoch: validation got worse while training improved
+Ours without modality dropout,0.369 ± 0.115,0.863 ± 0.012,0.968 ± 0.023,no clear overfitting or underfitting; overfitting after the best epoch: validation got worse while training improved

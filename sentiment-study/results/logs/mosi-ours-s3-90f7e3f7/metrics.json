@@ -1,0 +1,33 @@
+{
+  "run_id": "mosi-ours-s3-90f7e3f7",
+  "best_epoch": 5,
+  "epochs": 13,
+  "valid": {
+    "mae": 0.8766699419499224,
+    "corr": 0.7236738171819894,
+    "acc2": 0.8472222222222222,
+    "f1": 0.8462981426092094,
+    "acc2_with_neutral": 0.8296943231441049,
+    "f1_with_neutral": 0.829538653772314,
+    "clips": 229,
+    "clips_without_neutral": 216
+  },
+  "train": {
+    "mae": 0.5234577336535002,
+    "corr": 0.8778297074537714,
+    "acc2": 0.8984565393988627,
+    "f1": 0.8983929308453693,
+    "acc2_with_neutral": 0.8855140186915887,
+    "f1_with_neutral": 0.8856887734629841,
+    "clips": 1284,
+    "clips_without_neutral": 1231
+  },
+  "baseline_valid_mae": 1.4187945127487183,
+  "train_label_mean": 0.2344885617494583,
+  "parameters": 265988,
+  "width": 64,
+  "train_seconds": 38.76784252900097,
+  "diagnosis": [
+    "overfitting after the best epoch: validation got worse while training improved"
+  ]
+}

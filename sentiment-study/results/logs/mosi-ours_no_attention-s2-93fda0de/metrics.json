@@ -1,0 +1,33 @@
+{
+  "run_id": "mosi-ours_no_attention-s2-93fda0de",
+  "best_epoch": 13,
+  "epochs": 21,
+  "valid": {
+    "mae": 0.8886937340843495,
+    "corr": 0.6932482270296941,
+    "acc2": 0.8148148148148148,
+    "f1": 0.8154431073091359,
+    "acc2_with_neutral": 0.7947598253275109,
+    "f1_with_neutral": 0.7964203639171554,
+    "clips": 229,
+    "clips_without_neutral": 216
+  },
+  "train": {
+    "mae": 0.39462204098939385,
+    "corr": 0.9291242404363983,
+    "acc2": 0.934199837530463,
+    "f1": 0.9341460321446315,
+    "acc2_with_neutral": 0.9197819314641744,
+    "f1_with_neutral": 0.9198893827059575,
+    "clips": 1284,
+    "clips_without_neutral": 1231
+  },
+  "baseline_valid_mae": 1.4187945127487183,
+  "train_label_mean": 0.2344885617494583,
+  "parameters": 259564,
+  "width": 84,
+  "train_seconds": 52.81737380300365,
+  "diagnosis": [
+    "no clear overfitting or underfitting"
+  ]
+}

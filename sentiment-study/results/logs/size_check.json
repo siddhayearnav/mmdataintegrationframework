@@ -1,0 +1,76 @@
+{
+  "small_target_params": 65000,
+  "rule": 0.02,
+  "validation_mae": {
+    "text": {
+      "normal": 0.8862892318061476,
+      "small": 0.8845430934435676
+    },
+    "audio": {
+      "normal": 1.3299713098269168,
+      "small": 1.3276130329589786
+    },
+    "video": {
+      "normal": 1.376829228140251,
+      "small": 1.3765463088594345
+    },
+    "concat": {
+      "normal": 0.8855049755896023,
+      "small": 0.8894266153819956
+    },
+    "ours": {
+      "normal": 0.8710325427068699,
+      "small": 0.8852023899359995
+    },
+    "ours_no_attention": {
+      "normal": 0.8835568030930112,
+      "small": 0.8901203002796944
+    }
+  },
+  "run_ids": {
+    "text": [
+      "mosi-text-s0-4e021b10",
+      "mosi-text-s1-d04cf206",
+      "mosi-text-s2-7db172fb",
+      "mosi-text-s3-6b99cf49",
+      "mosi-text-s4-cca6b809"
+    ],
+    "audio": [
+      "mosi-audio-s0-ea0febb5",
+      "mosi-audio-s1-2474c50d",
+      "mosi-audio-s2-3aa1c585",
+      "mosi-audio-s3-07358ece",
+      "mosi-audio-s4-7296c85a"
+    ],
+    "video": [
+      "mosi-video-s0-bcc7877a",
+      "mosi-video-s1-375a7c17",
+      "mosi-video-s2-8eec9887",
+      "mosi-video-s3-c6fb9aab",
+      "mosi-video-s4-1f86d60e"
+    ],
+    "concat": [
+      "mosi-concat-s0-b7719d02",
+      "mosi-concat-s1-8458475c",
+      "mosi-concat-s2-ee7639e9",
+      "mosi-concat-s3-ddaeaf69",
+      "mosi-concat-s4-ce59b382"
+    ],
+    "ours": [
+      "mosi-ours-s0-29e40b6f",
+      "mosi-ours-s1-935f6fc5",
+      "mosi-ours-s2-5a9adda6",
+      "mosi-ours-s3-79ba1538",
+      "mosi-ours-s4-b6f39373"
+    ],
+    "ours_no_attention": [
+      "mosi-ours_no_attention-s0-2dc80d43",
+      "mosi-ours_no_attention-s1-e05a60ad",
+      "mosi-ours_no_attention-s2-101d7116",
+      "mosi-ours_no_attention-s3-48ce09c5",
+      "mosi-ours_no_attention-s4-808dbf86"
+    ]
+  },
+  "average_gain": -0.0033779416161452414,
+  "switch_to_small": false
+}

@@ -1,0 +1,73 @@
+{
+  "run_id": "mosi-concat-s0-b7719d02",
+  "spec": {
+    "name": "concat",
+    "fusion": "concat",
+    "modes": [
+      "text",
+      "audio",
+      "video"
+    ],
+    "seed": 0,
+    "modality_dropout": 0.3,
+    "lr": 0.001,
+    "dropout": 0.3,
+    "weight_decay": 0.01
+  },
+  "config": {
+    "dataset": "mosi",
+    "source": {
+      "feature_file": "aligned_50.pkl",
+      "feature_drive_id": "1VqjkYqcgUlggZVN7B3NpXwQ-BIWIXxkj",
+      "feature_sha256": "d3994fd25681f9c7ad6e9c6596a6fe9b4beb85ff7d478ba978b124139002e5f9",
+      "label_file": "label.csv",
+      "label_drive_id": "1dqyQI8iOHGjwofgq1DvAD-inW-zrTa2h"
+    },
+    "exclude_train_videos": [],
+    "model": {
+      "target_params": 65000,
+      "heads": 4,
+      "modality_dropout": 0.3
+    },
+    "train": {
+      "batch_size": 64,
+      "max_epochs": 60,
+      "patience": 8,
+      "grad_clip": 1.0,
+      "lr": 0.001,
+      "dropout": 0.1,
+      "weight_decay": 0.01
+    },
+    "tuning": {
+      "seed": 100,
+      "lr": [
+        0.0003,
+        0.001
+      ],
+      "dropout": [
+        0.1,
+        0.3
+      ],
+      "weight_decay": [
+        0.0001,
+        0.01
+      ]
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "missing_rates": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "mask_seed": 777,
+    "bootstrap_samples": 10000
+  }
+}

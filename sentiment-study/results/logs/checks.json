@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checks": {
+    "No shared clips or videos": {
+      "passed": true,
+      "detail": "no shared clip, video or re-upload"
+    },
+    "Labels match clips": {
+      "passed": true,
+      "detail": "0 clips disagree with the label file; labels run from -3 to 3"
+    },
+    "Metrics match a trusted library": {
+      "passed": true,
+      "detail": "largest difference from scikit-learn and SciPy: 3.3e-16"
+    },
+    "Average-guess baseline": {
+      "passed": true,
+      "detail": "validation MAE 1.419, accuracy 57.4%; a useful model must beat this"
+    },
+    "Can memorise 20 clips": {
+      "passed": true,
+      "detail": "MAE on those 20 clips: 0.007 (must be under 0.1)"
+    },
+    "Masked modes have no effect": {
+      "passed": true,
+      "detail": "largest change in any prediction: 0"
+    },
+    "Shuffled labels teach nothing": {
+      "passed": true,
+      "detail": "validation MAE 1.414 against a baseline of 1.419"
+    }
+  }
+}

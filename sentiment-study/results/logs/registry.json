@@ -1,0 +1,135 @@
+{
+  "tune": [
+    "mosi-text-s100-2f21e823",
+    "mosi-text-s100-fdcca40e",
+    "mosi-text-s100-22778c85",
+    "mosi-text-s100-f34af94a",
+    "mosi-text-s100-82d5af4a",
+    "mosi-text-s100-e95cbeee",
+    "mosi-text-s100-e789f9f1",
+    "mosi-text-s100-37f0dd15",
+    "mosi-audio-s100-49ac3d77",
+    "mosi-audio-s100-4e7fe49e",
+    "mosi-audio-s100-259dc30c",
+    "mosi-audio-s100-68ce4378",
+    "mosi-audio-s100-3a041ed0",
+    "mosi-audio-s100-ad4aad3f",
+    "mosi-audio-s100-31bf4612",
+    "mosi-audio-s100-5374a9da",
+    "mosi-video-s100-8c7d79ce",
+    "mosi-video-s100-fd15af4c",
+    "mosi-video-s100-2a5037fe",
+    "mosi-video-s100-8d3102b8",
+    "mosi-video-s100-4dc7327b",
+    "mosi-video-s100-fe43ee12",
+    "mosi-video-s100-08f4fbf7",
+    "mosi-video-s100-3ed4bc21",
+    "mosi-concat-s100-ef6c2955",
+    "mosi-concat-s100-7e58fe83",
+    "mosi-concat-s100-fb726bec",
+    "mosi-concat-s100-7a08ebb8",
+    "mosi-concat-s100-83d53b36",
+    "mosi-concat-s100-ae614130",
+    "mosi-concat-s100-e77852b8",
+    "mosi-concat-s100-c04a4a0e",
+    "mosi-ours-s100-7364783a",
+    "mosi-ours-s100-b2ba1054",
+    "mosi-ours-s100-8560afd8",
+    "mosi-ours-s100-fc11d7ae",
+    "mosi-ours-s100-22f8a2a5",
+    "mosi-ours-s100-c8b3a332",
+    "mosi-ours-s100-54c2db84",
+    "mosi-ours-s100-2b068416",
+    "mosi-ours_no_attention-s100-81b834a1",
+    "mosi-ours_no_attention-s100-2576536b",
+    "mosi-ours_no_attention-s100-e79af906",
+    "mosi-ours_no_attention-s100-fc26e5cc",
+    "mosi-ours_no_attention-s100-d247b4b9",
+    "mosi-ours_no_attention-s100-856b9b2c",
+    "mosi-ours_no_attention-s100-7e622870",
+    "mosi-ours_no_attention-s100-576ad927"
+  ],
+  "1": {
+    "text": [
+      "mosi-text-s0-92c97d8e",
+      "mosi-text-s1-d7ab9c33",
+      "mosi-text-s2-aa0b6adb",
+      "mosi-text-s3-0ec6caf5",
+      "mosi-text-s4-9c49cf70"
+    ],
+    "audio": [
+      "mosi-audio-s0-27a7f176",
+      "mosi-audio-s1-84b07db7",
+      "mosi-audio-s2-5bf0a9b1",
+      "mosi-audio-s3-e1aa72cd",
+      "mosi-audio-s4-646bcd83"
+    ],
+    "video": [
+      "mosi-video-s0-bde5c76f",
+      "mosi-video-s1-801ee877",
+      "mosi-video-s2-0757fdca",
+      "mosi-video-s3-32090376",
+      "mosi-video-s4-24478479"
+    ],
+    "concat": [
+      "mosi-concat-s0-fa1e8c39",
+      "mosi-concat-s1-86d37b20",
+      "mosi-concat-s2-0996c20e",
+      "mosi-concat-s3-120a2c13",
+      "mosi-concat-s4-25f7a62b"
+    ],
+    "ours": [
+      "mosi-ours-s0-59abb130",
+      "mosi-ours-s1-6d2fd374",
+      "mosi-ours-s2-11f51ca4",
+      "mosi-ours-s3-90f7e3f7",
+      "mosi-ours-s4-fd7bd981"
+    ],
+    "ours_no_attention": [
+      "mosi-ours_no_attention-s0-e67b7b9e",
+      "mosi-ours_no_attention-s1-698d928c",
+      "mosi-ours_no_attention-s2-93fda0de",
+      "mosi-ours_no_attention-s3-c1dbbb79",
+      "mosi-ours_no_attention-s4-dcfc1ceb"
+    ]
+  },
+  "4": {
+    "ours_text_audio": [
+      "mosi-ours_text_audio-s0-b9530f25",
+      "mosi-ours_text_audio-s1-117e8904",
+      "mosi-ours_text_audio-s2-034c009c",
+      "mosi-ours_text_audio-s3-57e00989",
+      "mosi-ours_text_audio-s4-3e640454"
+    ],
+    "ours_text_video": [
+      "mosi-ours_text_video-s0-e0c54b47",
+      "mosi-ours_text_video-s1-13e33e78",
+      "mosi-ours_text_video-s2-d949cd38",
+      "mosi-ours_text_video-s3-59927474",
+      "mosi-ours_text_video-s4-62bb6e55"
+    ],
+    "ours_audio_video": [
+      "mosi-ours_audio_video-s0-11029704",
+      "mosi-ours_audio_video-s1-25f29275",
+      "mosi-ours_audio_video-s2-42c6ceb9",
+      "mosi-ours_audio_video-s3-8ceb8ffe",
+      "mosi-ours_audio_video-s4-0a8b3b13"
+    ]
+  },
+  "6": {
+    "ours_no_gate": [
+      "mosi-ours_no_gate-s0-e2d2cbfe",
+      "mosi-ours_no_gate-s1-3854a29d",
+      "mosi-ours_no_gate-s2-8060b71b",
+      "mosi-ours_no_gate-s3-d2739fcc",
+      "mosi-ours_no_gate-s4-46c9d3fd"
+    ],
+    "ours_no_modality_dropout": [
+      "mosi-ours_no_modality_dropout-s0-205fda03",
+      "mosi-ours_no_modality_dropout-s1-2d5c3b34",
+      "mosi-ours_no_modality_dropout-s2-6a3ccb80",
+      "mosi-ours_no_modality_dropout-s3-5fd83cf5",
+      "mosi-ours_no_modality_dropout-s4-532f1811"
+    ]
+  }
+}

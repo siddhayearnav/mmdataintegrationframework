@@ -1,0 +1,33 @@
+{
+  "run_id": "mosi-concat-s1-8458475c",
+  "best_epoch": 14,
+  "epochs": 22,
+  "valid": {
+    "mae": 0.8869846158022443,
+    "corr": 0.6982394065891009,
+    "acc2": 0.8194444444444444,
+    "f1": 0.819787308862939,
+    "acc2_with_neutral": 0.8078602620087336,
+    "f1_with_neutral": 0.8089738538485953,
+    "clips": 229,
+    "clips_without_neutral": 216
+  },
+  "train": {
+    "mae": 0.44230985289549807,
+    "corr": 0.9092062060507554,
+    "acc2": 0.9203899268887084,
+    "f1": 0.9204284396779554,
+    "acc2_with_neutral": 0.9065420560747663,
+    "f1_with_neutral": 0.9067867464995241,
+    "clips": 1284,
+    "clips_without_neutral": 1231
+  },
+  "baseline_valid_mae": 1.4187945127487183,
+  "train_label_mean": 0.2344885617494583,
+  "parameters": 70633,
+  "width": 36,
+  "train_seconds": 63.86904024499745,
+  "diagnosis": [
+    "no clear overfitting or underfitting"
+  ]
+}

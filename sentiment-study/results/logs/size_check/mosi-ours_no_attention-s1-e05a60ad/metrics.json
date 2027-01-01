@@ -1,0 +1,33 @@
+{
+  "run_id": "mosi-ours_no_attention-s1-e05a60ad",
+  "best_epoch": 6,
+  "epochs": 14,
+  "valid": {
+    "mae": 0.8920670478527463,
+    "corr": 0.7217971755883833,
+    "acc2": 0.8472222222222222,
+    "f1": 0.8465981162119127,
+    "acc2_with_neutral": 0.834061135371179,
+    "f1_with_neutral": 0.834061135371179,
+    "clips": 229,
+    "clips_without_neutral": 216
+  },
+  "train": {
+    "mae": 0.5348589038099176,
+    "corr": 0.8729213930267229,
+    "acc2": 0.8943948009748173,
+    "f1": 0.8944294341235038,
+    "acc2_with_neutral": 0.8855140186915887,
+    "f1_with_neutral": 0.8857494964410852,
+    "clips": 1284,
+    "clips_without_neutral": 1231
+  },
+  "baseline_valid_mae": 1.4187945127487183,
+  "train_label_mean": 0.2344885617494583,
+  "parameters": 68044,
+  "width": 36,
+  "train_seconds": 39.43634362099874,
+  "diagnosis": [
+    "overfitting after the best epoch: validation got worse while training improved"
+  ]
+}

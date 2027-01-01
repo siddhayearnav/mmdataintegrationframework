@@ -1,0 +1,33 @@
+{
+  "run_id": "mosi-audio-s100-3a041ed0",
+  "best_epoch": 4,
+  "epochs": 12,
+  "valid": {
+    "mae": 1.3419082212916629,
+    "corr": 0.2344913829216602,
+    "acc2": 0.6435185185185185,
+    "f1": 0.6272089082546599,
+    "acc2_with_neutral": 0.6550218340611353,
+    "f1_with_neutral": 0.6392585391797384,
+    "clips": 229,
+    "clips_without_neutral": 216
+  },
+  "train": {
+    "mae": 1.2291115745553904,
+    "corr": 0.2896192107001727,
+    "acc2": 0.6060113728675873,
+    "f1": 0.6016582856988905,
+    "acc2_with_neutral": 0.6105919003115264,
+    "f1_with_neutral": 0.6067652560777775,
+    "clips": 1284,
+    "clips_without_neutral": 1231
+  },
+  "baseline_valid_mae": 1.4187945127487183,
+  "train_label_mean": 0.2344885617494583,
+  "parameters": 265945,
+  "width": 168,
+  "train_seconds": 12.936993336000114,
+  "diagnosis": [
+    "overfitting after the best epoch: validation got worse while training improved"
+  ]
+}

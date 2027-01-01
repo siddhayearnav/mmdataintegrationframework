@@ -1,0 +1,4 @@
+Model,Correct,Audio shuffled,Video shuffled,Both shuffled
+Concat fusion,0.956 ± 0.024,0.978 ± 0.016,0.969 ± 0.026,0.990 ± 0.022
+Prediction averaging,1.171 ± 0.014,1.215 ± 0.010,1.193 ± 0.012,1.236 ± 0.009
+Ours (attention + gate),0.966 ± 0.011,0.984 ± 0.015,0.980 ± 0.020,0.996 ± 0.024

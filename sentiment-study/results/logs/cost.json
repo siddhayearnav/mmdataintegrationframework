@@ -1,0 +1,129 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "torch": "2.16.0+cu132",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.10.0",
+    "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+    "device": "cpu (4 cores)",
+    "cuda": null,
+    "code_sha256": "ffc1469d41fb61b8a73064d7285ec6b2b2a4a35fcbba3f7fe8c56bac9a3d8c62"
+  },
+  "models": {
+    "text": {
+      "run_id": "mosi-text-s0-92c97d8e",
+      "parameters": 254209,
+      "inference_ms_one_clip": 1.1786795002990402,
+      "inference_ms_per_clip_in_batch": 0.16068787499534665,
+      "train_seconds_per_run": 21.809507566999855,
+      "seconds_per_epoch": 1.4331837126699893,
+      "train_run_ids": [
+        "mosi-text-s0-92c97d8e",
+        "mosi-text-s1-d7ab9c33",
+        "mosi-text-s2-aa0b6adb",
+        "mosi-text-s3-0ec6caf5",
+        "mosi-text-s4-9c49cf70"
+      ],
+      "train_devices": [
+        "cpu (4 cores)"
+      ],
+      "peak_train_memory_mb": null
+    },
+    "audio": {
+      "run_id": "mosi-audio-s0-27a7f176",
+      "parameters": 265945,
+      "inference_ms_one_clip": 0.9581634999449307,
+      "inference_ms_per_clip_in_batch": 0.10855168749657196,
+      "train_seconds_per_run": 17.577798624000117,
+      "seconds_per_epoch": 1.5664467506752235,
+      "train_run_ids": [
+        "mosi-audio-s0-27a7f176",
+        "mosi-audio-s1-84b07db7",
+        "mosi-audio-s2-5bf0a9b1",
+        "mosi-audio-s3-e1aa72cd",
+        "mosi-audio-s4-646bcd83"
+      ],
+      "train_devices": [
+        "cpu (4 cores)"
+      ],
+      "peak_train_memory_mb": null
+    },
+    "video": {
+      "run_id": "mosi-video-s0-bde5c76f",
+      "parameters": 256169,
+      "inference_ms_one_clip": 0.8667464999234653,
+      "inference_ms_per_clip_in_batch": 0.13489946093159233,
+      "train_seconds_per_run": 15.624097991599593,
+      "seconds_per_epoch": 1.5924266659821822,
+      "train_run_ids": [
+        "mosi-video-s0-bde5c76f",
+        "mosi-video-s1-801ee877",
+        "mosi-video-s2-0757fdca",
+        "mosi-video-s3-32090376",
+        "mosi-video-s4-24478479"
+      ],
+      "train_devices": [
+        "cpu (4 cores)"
+      ],
+      "peak_train_memory_mb": null
+    },
+    "concat": {
+      "run_id": "mosi-concat-s0-fa1e8c39",
+      "parameters": 252001,
+      "inference_ms_one_clip": 1.8743064997579495,
+      "inference_ms_per_clip_in_batch": 0.3212658281199765,
+      "train_seconds_per_run": 46.91022830999991,
+      "seconds_per_epoch": 2.3479803650662485,
+      "train_run_ids": [
+        "mosi-concat-s0-fa1e8c39",
+        "mosi-concat-s1-86d37b20",
+        "mosi-concat-s2-0996c20e",
+        "mosi-concat-s3-120a2c13",
+        "mosi-concat-s4-25f7a62b"
+      ],
+      "train_devices": [
+        "cpu (4 cores)"
+      ],
+      "peak_train_memory_mb": null
+    },
+    "ours": {
+      "run_id": "mosi-ours-s0-59abb130",
+      "parameters": 265988,
+      "inference_ms_one_clip": 3.7346919998526573,
+      "inference_ms_per_clip_in_batch": 0.44805075781084724,
+      "train_seconds_per_run": 59.45666267280039,
+      "seconds_per_epoch": 2.965683024145275,
+      "train_run_ids": [
+        "mosi-ours-s0-59abb130",
+        "mosi-ours-s1-6d2fd374",
+        "mosi-ours-s2-11f51ca4",
+        "mosi-ours-s3-90f7e3f7",
+        "mosi-ours-s4-fd7bd981"
+      ],
+      "train_devices": [
+        "cpu (4 cores)"
+      ],
+      "peak_train_memory_mb": null
+    },
+    "ours_no_attention": {
+      "run_id": "mosi-ours_no_attention-s0-e67b7b9e",
+      "parameters": 259564,
+      "inference_ms_one_clip": 2.39186350017917,
+      "inference_ms_per_clip_in_batch": 0.2676598515662931,
+      "train_seconds_per_run": 46.573286292200464,
+      "seconds_per_epoch": 2.4829904304129453,
+      "train_run_ids": [
+        "mosi-ours_no_attention-s0-e67b7b9e",
+        "mosi-ours_no_attention-s1-698d928c",
+        "mosi-ours_no_attention-s2-93fda0de",
+        "mosi-ours_no_attention-s3-c1dbbb79",
+        "mosi-ours_no_attention-s4-dcfc1ceb"
+      ],
+      "train_devices": [
+        "cpu (4 cores)"
+      ],
+      "peak_train_memory_mb": null
+    }
+  }
+}

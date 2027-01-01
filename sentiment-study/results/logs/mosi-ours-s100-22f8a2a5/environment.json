@@ -1,0 +1,11 @@
+{
+  "python": "3.13.18",
+  "torch": "2.16.0+cu132",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "scikit_learn": "1.10.0",
+  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "device": "cpu (4 cores)",
+  "cuda": null,
+  "code_sha256": "94e8f40ac318926d64b77b97957c3715b1d9bea2e527be8409a16a7f3a0304eb"
+}

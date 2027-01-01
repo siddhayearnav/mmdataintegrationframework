@@ -1,0 +1,33 @@
+{
+  "run_id": "mosi-ours_no_modality_dropout-s1-2d5c3b34",
+  "best_epoch": 14,
+  "epochs": 22,
+  "valid": {
+    "mae": 0.8833705926370933,
+    "corr": 0.6966363497600946,
+    "acc2": 0.8148148148148148,
+    "f1": 0.8138809427847736,
+    "acc2_with_neutral": 0.8078602620087336,
+    "f1_with_neutral": 0.8075007076336105,
+    "clips": 229,
+    "clips_without_neutral": 216
+  },
+  "train": {
+    "mae": 0.2949547713558622,
+    "corr": 0.9652920089521708,
+    "acc2": 0.9577579203899269,
+    "f1": 0.9577274479104869,
+    "acc2_with_neutral": 0.9439252336448598,
+    "f1_with_neutral": 0.9439949969727698,
+    "clips": 1284,
+    "clips_without_neutral": 1231
+  },
+  "baseline_valid_mae": 1.4187945127487183,
+  "train_label_mean": 0.2344885617494583,
+  "parameters": 265988,
+  "width": 64,
+  "train_seconds": 70.75176636300057,
+  "diagnosis": [
+    "no clear overfitting or underfitting"
+  ]
+}
