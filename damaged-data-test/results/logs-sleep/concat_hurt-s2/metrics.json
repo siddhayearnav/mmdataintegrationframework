@@ -1,0 +1,14 @@
+{
+  "run": "concat_hurt-s2",
+  "parameters": 263769,
+  "epochs": 15,
+  "best": {
+    "epoch": 7,
+    "train_loss": 0.5560008014572991,
+    "trust_loss": 0.0,
+    "valid_clean": 0.714734551497448,
+    "valid_damaged": 0.6531290654836186,
+    "seconds": 15.503535985946655
+  },
+  "seconds": 274.1820013523102
+}

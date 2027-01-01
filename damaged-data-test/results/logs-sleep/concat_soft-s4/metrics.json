@@ -1,0 +1,14 @@
+{
+  "run": "concat_soft-s4",
+  "parameters": 260464,
+  "epochs": 14,
+  "best": {
+    "epoch": 6,
+    "train_loss": 0.5659354028701782,
+    "trust_loss": 0.16944763525327047,
+    "valid_clean": 0.7176424593557684,
+    "valid_damaged": 0.6614991902854503,
+    "seconds": 19.96859097480774
+  },
+  "seconds": 273.38935470581055
+}

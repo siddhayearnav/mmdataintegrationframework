@@ -1,0 +1,12 @@
+{
+  "run": "ours_hurt-s0",
+  "width": 80,
+  "epochs": 35,
+  "best": {
+    "epoch": 27,
+    "train_loss": 0.15120331232982054,
+    "valid_clean": 0.587736462034278,
+    "valid_damaged": 0.5410712269910628,
+    "seconds": 44.539384841918945
+  }
+}

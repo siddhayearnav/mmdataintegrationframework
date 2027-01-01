@@ -1,0 +1,14 @@
+{
+  "run": "ours_soft_unguided-s3",
+  "parameters": 272335,
+  "epochs": 28,
+  "best": {
+    "epoch": 20,
+    "train_loss": 0.5111111610730489,
+    "trust_loss": 0.0,
+    "valid_clean": 0.7159061067092599,
+    "valid_damaged": 0.6691815087197319,
+    "seconds": 22.3905987739563
+  },
+  "seconds": 767.9146468639374
+}

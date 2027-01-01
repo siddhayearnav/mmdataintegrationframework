@@ -1,0 +1,14 @@
+{
+  "run": "ours_soft-s3",
+  "parameters": 272335,
+  "epochs": 25,
+  "best": {
+    "epoch": 17,
+    "train_loss": 0.52483566181748,
+    "trust_loss": 0.17067434238945997,
+    "valid_clean": 0.7219886204890782,
+    "valid_damaged": 0.6722012259799997,
+    "seconds": 31.715888023376465
+  },
+  "seconds": 748.5166277885437
+}

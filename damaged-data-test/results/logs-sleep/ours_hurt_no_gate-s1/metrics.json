@@ -1,0 +1,14 @@
+{
+  "run": "ours_hurt_no_gate-s1",
+  "parameters": 254461,
+  "epochs": 30,
+  "best": {
+    "epoch": 22,
+    "train_loss": 0.5116649151024995,
+    "trust_loss": 0.0,
+    "valid_clean": 0.7204036818076165,
+    "valid_damaged": 0.6789608930648985,
+    "seconds": 26.611121654510498
+  },
+  "seconds": 785.2749617099762
+}

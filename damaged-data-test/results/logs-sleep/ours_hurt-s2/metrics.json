@@ -1,0 +1,14 @@
+{
+  "run": "ours_hurt-s2",
+  "parameters": 254668,
+  "epochs": 23,
+  "best": {
+    "epoch": 15,
+    "train_loss": 0.5419126506823081,
+    "trust_loss": 0.0,
+    "valid_clean": 0.721566097759419,
+    "valid_damaged": 0.6719446825753435,
+    "seconds": 23.276326417922974
+  },
+  "seconds": 598.1366374492645
+}

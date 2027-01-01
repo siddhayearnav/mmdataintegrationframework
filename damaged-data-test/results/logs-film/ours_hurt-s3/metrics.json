@@ -1,0 +1,12 @@
+{
+  "run": "ours_hurt-s3",
+  "width": 80,
+  "epochs": 35,
+  "best": {
+    "epoch": 27,
+    "train_loss": 0.15060441330984048,
+    "valid_clean": 0.6003882508089692,
+    "valid_damaged": 0.5465319318262017,
+    "seconds": 37.83574318885803
+  }
+}

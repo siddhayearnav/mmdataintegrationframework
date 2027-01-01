@@ -1,0 +1,14 @@
+{
+  "run": "ours_soft_unguided-s4",
+  "parameters": 272335,
+  "epochs": 17,
+  "best": {
+    "epoch": 9,
+    "train_loss": 0.569841829865067,
+    "trust_loss": 0.0,
+    "valid_clean": 0.7270781208803441,
+    "valid_damaged": 0.6684500697697532,
+    "seconds": 25.579099416732788
+  },
+  "seconds": 429.40945076942444
+}

@@ -1,0 +1,14 @@
+{
+  "run": "ours_soft-s4",
+  "parameters": 272335,
+  "epochs": 17,
+  "best": {
+    "epoch": 9,
+    "train_loss": 0.574567562173914,
+    "trust_loss": 0.18375162589550018,
+    "valid_clean": 0.7243770285370038,
+    "valid_damaged": 0.6696390771208313,
+    "seconds": 22.816923141479492
+  },
+  "seconds": 456.68885350227356
+}

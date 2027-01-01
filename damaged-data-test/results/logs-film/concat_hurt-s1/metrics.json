@@ -1,0 +1,12 @@
+{
+  "run": "concat_hurt-s1",
+  "width": 88,
+  "epochs": 28,
+  "best": {
+    "epoch": 20,
+    "train_loss": 0.15944172213465294,
+    "valid_clean": 0.5900708154914731,
+    "valid_damaged": 0.5293632924208246,
+    "seconds": 43.01081442832947
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "run": "ours_soft-s2",
+  "parameters": 272335,
+  "epochs": 23,
+  "best": {
+    "epoch": 15,
+    "train_loss": 0.5296504934540501,
+    "trust_loss": 0.17382499624181677,
+    "valid_clean": 0.7202328951092738,
+    "valid_damaged": 0.6748679302850308,
+    "seconds": 32.09613633155823
+  },
+  "seconds": 698.3577396869659
+}
