@@ -1,0 +1,135 @@
+{
+  "tune": [
+    "sleep_edf-eeg-s100-e364238c",
+    "sleep_edf-eeg-s100-419d4729",
+    "sleep_edf-eeg-s100-6732a630",
+    "sleep_edf-eeg-s100-ef6855ae",
+    "sleep_edf-eeg-s100-705cd1f1",
+    "sleep_edf-eeg-s100-e313addc",
+    "sleep_edf-eeg-s100-17a12000",
+    "sleep_edf-eeg-s100-9609189a",
+    "sleep_edf-eog-s100-f41829f2",
+    "sleep_edf-eog-s100-43950299",
+    "sleep_edf-eog-s100-7c01f51d",
+    "sleep_edf-eog-s100-bab60833",
+    "sleep_edf-eog-s100-caf4f761",
+    "sleep_edf-eog-s100-76f730f3",
+    "sleep_edf-eog-s100-c21d2f02",
+    "sleep_edf-eog-s100-717ce9b3",
+    "sleep_edf-emg-s100-1179cd61",
+    "sleep_edf-emg-s100-d5510b9e",
+    "sleep_edf-emg-s100-a3ee4558",
+    "sleep_edf-emg-s100-41b70f92",
+    "sleep_edf-emg-s100-da9518f0",
+    "sleep_edf-emg-s100-eef96e6c",
+    "sleep_edf-emg-s100-0cf6b7b4",
+    "sleep_edf-emg-s100-d6a9d9c1",
+    "sleep_edf-concat-s100-d7eac485",
+    "sleep_edf-concat-s100-fd0bda4e",
+    "sleep_edf-concat-s100-a38051f2",
+    "sleep_edf-concat-s100-fdf55651",
+    "sleep_edf-concat-s100-b86fd3ed",
+    "sleep_edf-concat-s100-2b4a0397",
+    "sleep_edf-concat-s100-5283efcb",
+    "sleep_edf-concat-s100-6381e41b",
+    "sleep_edf-ours-s100-e7ee7fd6",
+    "sleep_edf-ours-s100-c25b3504",
+    "sleep_edf-ours-s100-861705c1",
+    "sleep_edf-ours-s100-f22fd6bb",
+    "sleep_edf-ours-s100-05f3f631",
+    "sleep_edf-ours-s100-6e800c2c",
+    "sleep_edf-ours-s100-669dc3fa",
+    "sleep_edf-ours-s100-52a8e330",
+    "sleep_edf-ours_no_attention-s100-46819916",
+    "sleep_edf-ours_no_attention-s100-d5462dd2",
+    "sleep_edf-ours_no_attention-s100-da316d05",
+    "sleep_edf-ours_no_attention-s100-2a0a57ca",
+    "sleep_edf-ours_no_attention-s100-41ee1b0a",
+    "sleep_edf-ours_no_attention-s100-d6f34614",
+    "sleep_edf-ours_no_attention-s100-12d1e02d",
+    "sleep_edf-ours_no_attention-s100-96b2ed59"
+  ],
+  "1": {
+    "eeg": [
+      "sleep_edf-eeg-s0-7de90e93",
+      "sleep_edf-eeg-s1-c2329789",
+      "sleep_edf-eeg-s2-bc6af2cb",
+      "sleep_edf-eeg-s3-a07bb4c9",
+      "sleep_edf-eeg-s4-1b58b56f"
+    ],
+    "eog": [
+      "sleep_edf-eog-s0-c901d7d9",
+      "sleep_edf-eog-s1-4ad8ecaa",
+      "sleep_edf-eog-s2-9f77ea39",
+      "sleep_edf-eog-s3-4990b8cb",
+      "sleep_edf-eog-s4-a044a49f"
+    ],
+    "emg": [
+      "sleep_edf-emg-s0-f96b2463",
+      "sleep_edf-emg-s1-06764757",
+      "sleep_edf-emg-s2-2c08d008",
+      "sleep_edf-emg-s3-5e40ce99",
+      "sleep_edf-emg-s4-dd4b722b"
+    ],
+    "concat": [
+      "sleep_edf-concat-s0-2044dbfd",
+      "sleep_edf-concat-s1-1c3956e6",
+      "sleep_edf-concat-s2-aeee3bb1",
+      "sleep_edf-concat-s3-44ca3fb3",
+      "sleep_edf-concat-s4-6e1b906d"
+    ],
+    "ours": [
+      "sleep_edf-ours-s0-62f334e1",
+      "sleep_edf-ours-s1-8f60438f",
+      "sleep_edf-ours-s2-77f7949f",
+      "sleep_edf-ours-s3-0bd2adc9",
+      "sleep_edf-ours-s4-4d8e0e90"
+    ],
+    "ours_no_attention": [
+      "sleep_edf-ours_no_attention-s0-88c82260",
+      "sleep_edf-ours_no_attention-s1-ee0b55ff",
+      "sleep_edf-ours_no_attention-s2-9664c456",
+      "sleep_edf-ours_no_attention-s3-cdaaae76",
+      "sleep_edf-ours_no_attention-s4-bd8178c5"
+    ]
+  },
+  "4": {
+    "ours_eeg_eog": [
+      "sleep_edf-ours_eeg_eog-s0-df5d995d",
+      "sleep_edf-ours_eeg_eog-s1-48d1dce2",
+      "sleep_edf-ours_eeg_eog-s2-a93af362",
+      "sleep_edf-ours_eeg_eog-s3-501f8e3f",
+      "sleep_edf-ours_eeg_eog-s4-6228f1f9"
+    ],
+    "ours_eeg_emg": [
+      "sleep_edf-ours_eeg_emg-s0-4f689758",
+      "sleep_edf-ours_eeg_emg-s1-d345b8f1",
+      "sleep_edf-ours_eeg_emg-s2-308f6fd7",
+      "sleep_edf-ours_eeg_emg-s3-4027adac",
+      "sleep_edf-ours_eeg_emg-s4-9fc278a6"
+    ],
+    "ours_eog_emg": [
+      "sleep_edf-ours_eog_emg-s0-2da09c0c",
+      "sleep_edf-ours_eog_emg-s1-3b24c39a",
+      "sleep_edf-ours_eog_emg-s2-62eaf10d",
+      "sleep_edf-ours_eog_emg-s3-1ec180ec",
+      "sleep_edf-ours_eog_emg-s4-a5a6834c"
+    ]
+  },
+  "6": {
+    "ours_no_gate": [
+      "sleep_edf-ours_no_gate-s0-2d765e6c",
+      "sleep_edf-ours_no_gate-s1-ae995139",
+      "sleep_edf-ours_no_gate-s2-bdc8d6c1",
+      "sleep_edf-ours_no_gate-s3-7c3d6610",
+      "sleep_edf-ours_no_gate-s4-f73da32f"
+    ],
+    "ours_no_modality_dropout": [
+      "sleep_edf-ours_no_modality_dropout-s0-e4b49054",
+      "sleep_edf-ours_no_modality_dropout-s1-4c926654",
+      "sleep_edf-ours_no_modality_dropout-s2-04e7a69d",
+      "sleep_edf-ours_no_modality_dropout-s3-f6e1c429",
+      "sleep_edf-ours_no_modality_dropout-s4-981f6246"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "run_id": "sleep_edf-ours-s0-3e52a43c",
+  "best_epoch": 12,
+  "epochs": 20,
+  "valid": {
+    "macro_f1": 0.1974494020958,
+    "accuracy": 0.39884615384615385,
+    "kappa": 0.07094954703703711,
+    "loss": 1.4593143463134766,
+    "f1_0": 0.38058502089360335,
+    "f1_1": 0.03558718861209965,
+    "f1_2": 0.5363353468790042,
+    "f1_3": 0.034739454094292806,
+    "f1_4": 0.0,
+    "windows": 5200
+  },
+  "train": {
+    "macro_f1": 0.21711757282037675,
+    "accuracy": 0.39755555555555555,
+    "kappa": 0.07869301155477074,
+    "loss": 1.3849695920944214,
+    "f1_0": 0.39385943871432,
+    "f1_1": 0.047619047619047616,
+    "f1_2": 0.5124787294384572,
+    "f1_3": 0.13163064833005894,
+    "f1_4": 0.0,
+    "windows": 13500
+  },
+  "baseline_valid_loss": 1.4289050211071306,
+  "train_shares": [
+    0.318,
+    0.12674074074074074,
+    0.36703703703703705,
+    0.06288888888888888,
+    0.12533333333333332
+  ],
+  "parameters": 254668,
+  "width": 68,
+  "train_seconds": 334.3594197450004,
+  "diagnosis": [
+    "overfitting by the last epoch: validation loss rose while training loss fell",
+    "underfitting: training and validation are both close to the baseline"
+  ]
+}

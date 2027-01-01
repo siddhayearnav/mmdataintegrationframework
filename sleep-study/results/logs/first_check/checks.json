@@ -1,0 +1,33 @@
+{
+  "passed": false,
+  "checks": {
+    "No shared people or windows": {
+      "passed": true,
+      "detail": "no shared person, window or copied recording"
+    },
+    "Labels and signals match the recordings": {
+      "passed": true,
+      "detail": "0 of 4142 labels and largest signal difference 2.0e-07 against a second, independent reader"
+    },
+    "Metrics match a trusted library": {
+      "passed": true,
+      "detail": "largest difference from scikit-learn: 4.2e-17"
+    },
+    "Baseline to beat": {
+      "passed": true,
+      "detail": "always answering N2 gives validation accuracy 40.6%, macro-F1 0.115"
+    },
+    "Can memorise 20 windows": {
+      "passed": true,
+      "detail": "100% of those 20 windows right (must be 100%)"
+    },
+    "Masked modes have no effect": {
+      "passed": true,
+      "detail": "largest change in any prediction: 0"
+    },
+    "Shuffled labels teach nothing": {
+      "passed": false,
+      "detail": "validation kappa 0.071 (0 = chance), accuracy 39.9%"
+    }
+  }
+}

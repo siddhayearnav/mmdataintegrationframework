@@ -1,0 +1,8 @@
+Model,Macro-F1,Accuracy,Cohen's kappa
+Brain waves only,0.684 ± 0.008,0.772 ± 0.007,0.684 ± 0.011
+Eye movement only,0.634 ± 0.015,0.709 ± 0.014,0.597 ± 0.017
+Muscle activity only,0.316 ± 0.007,0.500 ± 0.007,0.274 ± 0.010
+"Ours, brain + eye",0.726 ± 0.004,0.798 ± 0.009,0.721 ± 0.010
+"Ours, brain + muscle",0.716 ± 0.006,0.789 ± 0.007,0.708 ± 0.009
+"Ours, eye + muscle",0.653 ± 0.011,0.710 ± 0.016,0.602 ± 0.016
+Ours (attention + gate),0.741 ± 0.004,0.797 ± 0.005,0.724 ± 0.005

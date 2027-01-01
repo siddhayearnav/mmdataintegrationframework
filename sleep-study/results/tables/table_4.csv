@@ -1,0 +1,7 @@
+Model,Parameters,Training s per run,s per epoch,"Inference ms, one window","ms per window, batch of 64"
+Brain waves only,"260,805",171,11.6,0.91,0.106
+Eye movement only,"263,389",125,10.5,0.88,0.105
+Muscle activity only,"266,117",194,10.6,0.88,0.098
+Concat fusion,"263,769",206,16.6,1.52,0.166
+Ours (attention + gate),"254,668",521,26.6,2.64,0.366
+Ours without attention,"267,176",325,18.2,1.46,0.160

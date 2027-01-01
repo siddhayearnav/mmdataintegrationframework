@@ -1,0 +1,7 @@
+Ours against,Measure,Difference,95% interval,p,p after Holm,Verdict
+Brain waves only,Macro-F1,+0.0565,+0.0443 to +0.0705,0.0002,0.0012,ours is better
+Brain waves only,Accuracy,+0.0253,+0.0136 to +0.0365,0.0002,0.0012,ours is better
+Concat fusion,Macro-F1,+0.0127,+0.0060 to +0.0204,0.0002,0.0012,ours is better
+Concat fusion,Accuracy,+0.0086,+0.0014 to +0.0176,0.0142,0.0284,ours is better
+Ours without attention,Macro-F1,+0.0142,+0.0033 to +0.0272,0.0060,0.0180,ours is better
+Ours without attention,Accuracy,+0.0044,-0.0067 to +0.0161,0.4492,0.4492,no clear difference

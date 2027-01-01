@@ -1,0 +1,8 @@
+Model,Macro-F1,Accuracy,Cohen's kappa
+Always answer N2,0.116,0.406,0.000
+Brain waves only,0.684 ± 0.008,0.772 ± 0.007,0.684 ± 0.011
+Eye movement only,0.634 ± 0.015,0.709 ± 0.014,0.597 ± 0.017
+Muscle activity only,0.316 ± 0.007,0.500 ± 0.007,0.274 ± 0.010
+Prediction averaging,0.689 ± 0.016,0.795 ± 0.007,0.707 ± 0.011
+Concat fusion,0.728 ± 0.004,0.789 ± 0.011,0.711 ± 0.013
+Ours (attention + gate),0.741 ± 0.004,0.797 ± 0.005,0.724 ± 0.005

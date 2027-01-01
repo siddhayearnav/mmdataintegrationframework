@@ -1,0 +1,37 @@
+Removed,Model,0%,25%,50%,75%,100%
+Brain waves removed,Brain waves only,0.681 ± 0.002,0.592 ± 0.002,0.480 ± 0.003,0.334 ± 0.002,0.115 ± 0.000
+Brain waves removed,Eye movement only,0.608 ± 0.005,0.608 ± 0.005,0.608 ± 0.005,0.608 ± 0.005,0.608 ± 0.005
+Brain waves removed,Muscle activity only,0.320 ± 0.014,0.320 ± 0.014,0.320 ± 0.014,0.320 ± 0.014,0.320 ± 0.014
+Brain waves removed,Concat fusion,0.708 ± 0.008,0.683 ± 0.004,0.652 ± 0.011,0.614 ± 0.023,0.576 ± 0.035
+Brain waves removed,Ours (attention + gate),0.711 ± 0.004,0.689 ± 0.005,0.663 ± 0.005,0.631 ± 0.006,0.602 ± 0.009
+Brain waves removed,Prediction averaging,0.673 ± 0.017,0.645 ± 0.017,0.618 ± 0.017,0.587 ± 0.017,0.554 ± 0.016
+Eye movement removed,Brain waves only,0.681 ± 0.002,0.681 ± 0.002,0.681 ± 0.002,0.681 ± 0.002,0.681 ± 0.002
+Eye movement removed,Eye movement only,0.608 ± 0.005,0.529 ± 0.007,0.431 ± 0.006,0.302 ± 0.004,0.115 ± 0.000
+Eye movement removed,Muscle activity only,0.320 ± 0.014,0.320 ± 0.014,0.320 ± 0.014,0.320 ± 0.014,0.320 ± 0.014
+Eye movement removed,Concat fusion,0.708 ± 0.008,0.704 ± 0.007,0.693 ± 0.007,0.683 ± 0.006,0.674 ± 0.007
+Eye movement removed,Ours (attention + gate),0.711 ± 0.004,0.705 ± 0.003,0.699 ± 0.003,0.691 ± 0.004,0.684 ± 0.006
+Eye movement removed,Prediction averaging,0.673 ± 0.017,0.667 ± 0.016,0.663 ± 0.016,0.655 ± 0.016,0.648 ± 0.017
+Muscle activity removed,Brain waves only,0.681 ± 0.002,0.681 ± 0.002,0.681 ± 0.002,0.681 ± 0.002,0.681 ± 0.002
+Muscle activity removed,Eye movement only,0.608 ± 0.005,0.608 ± 0.005,0.608 ± 0.005,0.608 ± 0.005,0.608 ± 0.005
+Muscle activity removed,Muscle activity only,0.320 ± 0.014,0.293 ± 0.011,0.255 ± 0.008,0.202 ± 0.005,0.115 ± 0.000
+Muscle activity removed,Concat fusion,0.708 ± 0.008,0.704 ± 0.007,0.697 ± 0.008,0.693 ± 0.007,0.688 ± 0.008
+Muscle activity removed,Ours (attention + gate),0.711 ± 0.004,0.706 ± 0.006,0.704 ± 0.007,0.700 ± 0.007,0.698 ± 0.005
+Muscle activity removed,Prediction averaging,0.673 ± 0.017,0.677 ± 0.014,0.685 ± 0.012,0.689 ± 0.009,0.694 ± 0.008
+Brain waves and Eye movement removed,Brain waves only,0.681 ± 0.002,0.592 ± 0.002,0.480 ± 0.003,0.334 ± 0.002,0.115 ± 0.000
+Brain waves and Eye movement removed,Eye movement only,0.608 ± 0.005,0.529 ± 0.007,0.431 ± 0.006,0.302 ± 0.004,0.115 ± 0.000
+Brain waves and Eye movement removed,Muscle activity only,0.320 ± 0.014,0.320 ± 0.014,0.320 ± 0.014,0.320 ± 0.014,0.320 ± 0.014
+Brain waves and Eye movement removed,Concat fusion,0.708 ± 0.008,0.630 ± 0.006,0.534 ± 0.006,0.421 ± 0.009,0.272 ± 0.022
+Brain waves and Eye movement removed,Ours (attention + gate),0.711 ± 0.004,0.631 ± 0.005,0.537 ± 0.007,0.419 ± 0.016,0.266 ± 0.030
+Brain waves and Eye movement removed,Prediction averaging,0.673 ± 0.017,0.602 ± 0.019,0.525 ± 0.018,0.434 ± 0.017,0.320 ± 0.014
+Brain waves and Muscle activity removed,Brain waves only,0.681 ± 0.002,0.592 ± 0.002,0.480 ± 0.003,0.334 ± 0.002,0.115 ± 0.000
+Brain waves and Muscle activity removed,Eye movement only,0.608 ± 0.005,0.608 ± 0.005,0.608 ± 0.005,0.608 ± 0.005,0.608 ± 0.005
+Brain waves and Muscle activity removed,Muscle activity only,0.320 ± 0.014,0.293 ± 0.011,0.255 ± 0.008,0.202 ± 0.005,0.115 ± 0.000
+Brain waves and Muscle activity removed,Concat fusion,0.708 ± 0.008,0.680 ± 0.005,0.648 ± 0.008,0.616 ± 0.012,0.585 ± 0.018
+Brain waves and Muscle activity removed,Ours (attention + gate),0.711 ± 0.004,0.682 ± 0.005,0.650 ± 0.006,0.612 ± 0.007,0.578 ± 0.009
+Brain waves and Muscle activity removed,Prediction averaging,0.673 ± 0.017,0.658 ± 0.015,0.643 ± 0.012,0.626 ± 0.008,0.608 ± 0.005
+Eye movement and Muscle activity removed,Brain waves only,0.681 ± 0.002,0.681 ± 0.002,0.681 ± 0.002,0.681 ± 0.002,0.681 ± 0.002
+Eye movement and Muscle activity removed,Eye movement only,0.608 ± 0.005,0.529 ± 0.007,0.431 ± 0.006,0.302 ± 0.004,0.115 ± 0.000
+Eye movement and Muscle activity removed,Muscle activity only,0.320 ± 0.014,0.293 ± 0.011,0.255 ± 0.008,0.202 ± 0.005,0.115 ± 0.000
+Eye movement and Muscle activity removed,Concat fusion,0.708 ± 0.008,0.697 ± 0.007,0.684 ± 0.009,0.672 ± 0.009,0.659 ± 0.013
+Eye movement and Muscle activity removed,Ours (attention + gate),0.711 ± 0.004,0.696 ± 0.003,0.685 ± 0.005,0.672 ± 0.008,0.661 ± 0.012
+Eye movement and Muscle activity removed,Prediction averaging,0.673 ± 0.017,0.675 ± 0.013,0.679 ± 0.009,0.680 ± 0.007,0.681 ± 0.002

@@ -1,0 +1,43 @@
+{
+  "run_id": "sleep_edf-ours-s0-7d736484",
+  "best_epoch": 12,
+  "epochs": 300,
+  "valid": {
+    "macro_f1": 0.8,
+    "accuracy": 1.0,
+    "kappa": 1.0,
+    "loss": 0.34557443857192993,
+    "f1_0": 1.0,
+    "f1_1": 0.0,
+    "f1_2": 1.0,
+    "f1_3": 1.0,
+    "f1_4": 1.0,
+    "windows": 20
+  },
+  "train": {
+    "macro_f1": 0.8,
+    "accuracy": 1.0,
+    "kappa": 1.0,
+    "loss": 0.34557443857192993,
+    "f1_0": 1.0,
+    "f1_1": 0.0,
+    "f1_2": 1.0,
+    "f1_3": 1.0,
+    "f1_4": 1.0,
+    "windows": 20
+  },
+  "baseline_valid_loss": 1.1611208182831163,
+  "train_shares": [
+    0.45,
+    0.0,
+    0.35,
+    0.15,
+    0.05
+  ],
+  "parameters": 254668,
+  "width": 68,
+  "train_seconds": 14.131726928998546,
+  "diagnosis": [
+    "no clear overfitting or underfitting"
+  ]
+}

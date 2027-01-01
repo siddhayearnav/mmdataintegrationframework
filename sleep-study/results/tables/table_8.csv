@@ -1,0 +1,12 @@
+Model,Train macro-F1,Validation macro-F1,Test macro-F1,Loss curves
+Brain waves only,0.752 ± 0.021,0.681 ± 0.002,0.684 ± 0.008,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+Eye movement only,0.700 ± 0.057,0.608 ± 0.005,0.634 ± 0.015,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+Muscle activity only,0.348 ± 0.010,0.320 ± 0.014,0.316 ± 0.007,no clear overfitting or underfitting (3 of 5 runs); overfitting by the last epoch: validation loss rose while training loss fell (2 of 5 runs)
+Concat fusion,0.800 ± 0.018,0.708 ± 0.008,0.728 ± 0.004,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+Ours (attention + gate),0.834 ± 0.016,0.711 ± 0.004,0.741 ± 0.004,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+"Ours, brain + eye",0.809 ± 0.030,0.714 ± 0.004,0.726 ± 0.004,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+"Ours, brain + muscle",0.773 ± 0.012,0.694 ± 0.004,0.716 ± 0.006,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+"Ours, eye + muscle",0.717 ± 0.015,0.639 ± 0.005,0.653 ± 0.011,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+Ours without attention,0.809 ± 0.015,0.711 ± 0.007,0.727 ± 0.008,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+Ours without gate,0.830 ± 0.014,0.711 ± 0.006,0.742 ± 0.006,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)
+Ours without modality dropout,0.846 ± 0.024,0.702 ± 0.008,0.733 ± 0.006,overfitting by the last epoch: validation loss rose while training loss fell (5 of 5 runs)

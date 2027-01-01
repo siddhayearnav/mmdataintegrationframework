@@ -1,0 +1,88 @@
+{
+  "run_id": "sleep_edf-ours-s14-53d83971",
+  "spec": {
+    "name": "ours",
+    "fusion": "attention",
+    "modes": [
+      "eeg",
+      "eog",
+      "emg"
+    ],
+    "seed": 14,
+    "modality_dropout": 0.3,
+    "lr": 0.001,
+    "dropout": 0.1,
+    "weight_decay": 0.01,
+    "shuffle_labels": true,
+    "tag": "scrambled labels"
+  },
+  "config": {
+    "dataset": "sleep_edf",
+    "source": {
+      "base_url": "https://physionet-open.s3.amazonaws.com/sleep-edfx/1.0.0/",
+      "licence": "Open Data Commons Attribution License v1.0"
+    },
+    "data": {
+      "nights_per_person": 1,
+      "wake_margin_minutes": 30,
+      "step_seconds": 2,
+      "max_hz": 30,
+      "split_seed": 2026,
+      "people": {
+        "train": 45,
+        "valid": 13,
+        "test": 20
+      },
+      "windows_per_person": {
+        "train": 300,
+        "valid": 400,
+        "test": null
+      }
+    },
+    "model": {
+      "target_params": 260000,
+      "heads": 4,
+      "modality_dropout": 0.3
+    },
+    "train": {
+      "batch_size": 128,
+      "max_epochs": 8,
+      "patience": 8,
+      "grad_clip": 1.0,
+      "lr": 0.001,
+      "dropout": 0.1,
+      "weight_decay": 0.01
+    },
+    "tuning": {
+      "seed": 100,
+      "lr": [
+        0.0003,
+        0.001
+      ],
+      "dropout": [
+        0.1,
+        0.3
+      ],
+      "weight_decay": [
+        0.0001,
+        0.01
+      ]
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "missing_rates": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "mask_seed": 777,
+    "bootstrap_samples": 10000
+  }
+}

@@ -1,0 +1,4 @@
+Model,Correct,Eye movement shuffled,Muscle activity shuffled,Eye movement and Muscle activity shuffled
+Concat fusion,0.728 ± 0.004,0.606 ± 0.011,0.690 ± 0.005,0.528 ± 0.009
+Prediction averaging,0.689 ± 0.016,0.525 ± 0.021,0.674 ± 0.015,0.399 ± 0.030
+Ours (attention + gate),0.741 ± 0.004,0.621 ± 0.010,0.701 ± 0.007,0.554 ± 0.012
